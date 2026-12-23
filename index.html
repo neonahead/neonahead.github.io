@@ -1,12 +1,123 @@
 <!doctype html>
 <html lang="de">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neon Ahead – Endless Runner</title>
-<meta name="description" content="Neon Ahead – ein Endless Runner in einer leuchtenden Cyberpunk-Stadt für iPhone und iPad. / A neon endless runner for iPhone and iPad.">
-<style>:root{color-scheme:dark}body{margin:0;background:#09101d;color:#e6edf7;font:17px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:56px 24px}h1{font-size:44px;line-height:1.1;margin:0 0 8px;letter-spacing:.5px;color:#7fe8ff;text-shadow:0 0 18px rgba(127,232,255,.55)}.sub{color:#ff7ad9;font-weight:600;margin:0 0 28px}a{color:#7fe8ff}.links{display:flex;gap:20px;flex-wrap:wrap;margin-top:32px}.muted{color:#aabbcf}</style></head>
-<body><main>
-<h1>Neon Ahead</h1>
-<p class="sub">Neon Endless Runner für iPhone und iPad</p>
-<p>Drei Spuren. Eine Stadt aus Neon. Wie weit kommst du? Wechsle die Spur, spring auf rasende Züge, rutsch unter Sperren hindurch und schalte 24 Figuren frei – kostenlos, ohne Werbung, ohne Tracking.</p>
-<p class="muted">Three lanes. One neon city. How far can you go? Free, no ads, no tracking.</p>
-<p class="links"><a href="support.html">Hilfe &amp; Support / Help</a><a href="privacy.html">Datenschutz / Privacy</a><a href="mailto:neonahead.game@gmail.com">neonahead.game@gmail.com</a></p>
-</main></body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Neon Ahead – Endless Runner für iPhone und iPad</title>
+<meta name="description" content="Drei Spuren, zwölf Welten und eine Spiegelwelt: Neon Ahead ist ein Endless Runner für iPhone und iPad. Kostenlos, ohne Werbung. / A free endless runner for iPhone and iPad, no ads.">
+<meta name="theme-color" content="#0d0e1b">
+<meta property="og:title" content="Neon Ahead"><meta property="og:type" content="website"><meta property="og:url" content="https://neonahead.github.io/">
+<meta property="og:description" content="Drei Spuren, zwölf Welten und eine Spiegelwelt: Neon Ahead ist ein Endless Runner für iPhone und iPad. Kostenlos, ohne Werbung. / A free endless runner for iPhone and iPad, no ads."><meta property="og:image" content="https://neonahead.github.io/bilder/teilen.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="bilder/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="bilder/icon-180.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+<section class="buehne" id="buehne" aria-label="Neon Ahead">
+<picture class="da" style="--ton: 8 9 20; --quer: 0.8; --hoch: 0.55"><source media="(max-aspect-ratio: 1/1)" srcset="bilder/welt-1-hoch.jpg"><img src="bilder/welt-1-quer.jpg" alt="" width="1920" height="1200" draggable="false"></picture>
+<nav class="kopf rahmen">
+<a href="support.html" data-s="de" lang="de">Hilfe</a><a href="support.html#en" data-s="en" lang="en">Help</a>
+<a href="privacy.html" data-s="de" lang="de">Datenschutz</a><a href="privacy.html#en" data-s="en" lang="en">Privacy</a>
+<button type="button" id="sprache"><span data-s="de" lang="en">English</span><span data-s="en" lang="de">Deutsch</span></button>
+</nav>
+<div class="titel rahmen">
+<h1><span>Neon </span><span>Ahead</span></h1>
+<p data-s="de" lang="de" class="stark">Drei Spuren, zwölf Welten. Wie weit kommst du?</p><p data-s="en" lang="en" class="stark">Three lanes, twelve worlds. How far can you go?</p>
+<p data-s="de" lang="de">Bald im App Store für iPhone und iPad. Kostenlos, ohne Werbung.</p><p data-s="en" lang="en">Coming soon to the App Store for iPhone and iPad. Free, no ads.</p>
+</div>
+<div class="welten rahmen">
+<ul class="gruppen">
+<li><h2><span data-s="de" lang="de">Stadt</span><span data-s="en" lang="en">City</span></h2><ul><li><button type="button" data-w="0" aria-pressed="true"><span data-s="de" lang="de">Neon District</span><span data-s="en" lang="en">Neon District</span></button></li><li><button type="button" data-w="1" aria-pressed="false"><span data-s="de" lang="de">Industriesektor</span><span data-s="en" lang="en">Industrial Sector</span></button></li><li><button type="button" data-w="2" aria-pressed="false"><span data-s="de" lang="de">Datenwüste</span><span data-s="en" lang="en">Data Wastes</span></button></li><li><button type="button" data-w="3" aria-pressed="false"><span data-s="de" lang="de">Blutmond</span><span data-s="en" lang="en">Blood Moon</span></button></li></ul></li>
+<li><h2><span data-s="de" lang="de">Natur</span><span data-s="en" lang="en">Nature</span></h2><ul><li><button type="button" data-w="4" aria-pressed="false"><span data-s="de" lang="de">Lianenpfad</span><span data-s="en" lang="en">Vine Trail</span></button></li><li><button type="button" data-w="5" aria-pressed="false"><span data-s="de" lang="de">Die Teilung</span><span data-s="en" lang="en">The Parting</span></button></li><li><button type="button" data-w="6" aria-pressed="false"><span data-s="de" lang="de">Atlantis</span><span data-s="en" lang="en">Atlantis</span></button></li><li><button type="button" data-w="7" aria-pressed="false"><span data-s="de" lang="de">Geode</span><span data-s="en" lang="en">Geode</span></button></li></ul></li>
+<li><h2><span data-s="de" lang="de">Elemente</span><span data-s="en" lang="en">Elements</span></h2><ul><li><button type="button" data-w="8" aria-pressed="false"><span data-s="de" lang="de">Magma</span><span data-s="en" lang="en">Magma</span></button></li><li><button type="button" data-w="9" aria-pressed="false"><span data-s="de" lang="de">Polarlicht</span><span data-s="en" lang="en">Aurora</span></button></li><li><button type="button" data-w="10" aria-pressed="false"><span data-s="de" lang="de">Stratos</span><span data-s="en" lang="en">Stratos</span></button></li><li><button type="button" data-w="11" aria-pressed="false"><span data-s="de" lang="de">Gewitterfront</span><span data-s="en" lang="en">Storm Front</span></button></li></ul></li>
+</ul>
+<div class="blaettern"><button type="button" id="zurueck"><span aria-hidden="true">‹</span><span class="nur-vorlesen"><span data-s="de" lang="de">Vorige Welt</span><span data-s="en" lang="en">Previous world</span></span></button><p id="weltname"><span data-s="de" lang="de">Neon District</span><span data-s="en" lang="en">Neon District</span><small>1 / 12</small></p><button type="button" id="weiter"><span aria-hidden="true">›</span><span class="nur-vorlesen"><span data-s="de" lang="de">Nächste Welt</span><span data-s="en" lang="en">Next world</span></span></button></div>
+<div class="halt"><button type="button" class="pause" id="wechsel"><i></i><span class="nur-vorlesen"><span data-s="de" lang="de">Automatischen Wechsel anhalten oder fortsetzen</span><span data-s="en" lang="en">Pause or resume the automatic change</span></span></button></div>
+</div>
+</section>
+
+<section class="abschnitt rahmen">
+<div class="zwei">
+<div class="film"><video muted loop playsinline preload="none" poster="bilder/film-lauf.jpg" aria-label="Neon Ahead, Gameplay"><source src="film/lauf.mp4" type="video/mp4"></video><button type="button" class="pause steht"><i></i><span class="nur-vorlesen"><span data-s="de" lang="de">Film abspielen oder anhalten</span><span data-s="en" lang="en">Play or pause the clip</span></span></button></div>
+<div class="worte">
+<h2 data-s="de" lang="de">Ein Daumen reicht</h2><h2 data-s="en" lang="en">One thumb is all you need</h2>
+<p data-s="de" lang="de">Züge, Sperren und Tore kommen dir entgegen, und das Tempo steigt in jedem Lauf. Der Film zeigt einen einzigen Lauf, nur die Welt wechselt. Im Spiel hat jede ihre eigene Musik.</p><p data-s="en" lang="en">Trains, barriers and gates come at you, and the pace climbs during every run. The clip shows one single run, only the world changes. In the game, each one has its own music.</p>
+<dl class="griffe">
+<dt><span data-s="de" lang="de">Links, rechts</span><span data-s="en" lang="en">Left, right</span></dt><dd><span data-s="de" lang="de">Spur wechseln</span><span data-s="en" lang="en">Change lanes</span></dd>
+<dt><span data-s="de" lang="de">Hoch</span><span data-s="en" lang="en">Up</span></dt><dd><span data-s="de" lang="de">Springen, auch aufs Zugdach</span><span data-s="en" lang="en">Jump, even onto a train roof</span></dd>
+<dt><span data-s="de" lang="de">Runter</span><span data-s="en" lang="en">Down</span></dt><dd><span data-s="de" lang="de">Rutschen, in der Luft schneller landen</span><span data-s="en" lang="en">Slide, or land faster in midair</span></dd>
+<dt><span data-s="de" lang="de">Zweimal tippen</span><span data-s="en" lang="en">Double-tap</span></dt><dd><span data-s="de" lang="de">Zeitlupe, solange du Chrono-Kerne hast</span><span data-s="en" lang="en">Slow motion, as long as you have Chrono Cores</span></dd>
+</dl>
+</div>
+</div>
+</section>
+
+<section class="abschnitt rahmen beyond">
+<div class="zwei">
+<div class="worte">
+<h2 data-s="de" lang="de">Beyond, die Spiegelwelt</h2><h2 data-s="en" lang="en">Beyond, the mirror world</h2>
+<p data-s="de" lang="de">Das Neon der Welten erlischt. Zum Aufladen brauchst du Daten, und die gibt es nur auf der anderen Seite.</p><p data-s="en" lang="en">The neon of the worlds is fading. Recharging them takes data, and data only exists on the other side.</p>
+<p data-s="de" lang="de">Am Rand der Strecke warten Röhren. Lauf die Rampe hoch, spring und wisch im Sprung nach außen: Die Strecke dreht sich, und du läufst in Beyond weiter.</p><p data-s="en" lang="en">Tubes wait at the edge of the track. Run up the ramp, jump and swipe outward in midair: the track turns over and you keep running in Beyond.</p>
+<p data-s="de" lang="de">Nach 750 Metern geht es zurück, und deine Daten bringen die Welt wieder zum Leuchten. Ein Crash wirft dich früher raus, dann sind die Daten dieses Besuchs weg.</p><p data-s="en" lang="en">After 750 metres you return, and your data makes the world glow again. A crash throws you out early, and the data of that visit is lost.</p>
+</div>
+<div class="film"><video muted loop playsinline preload="none" poster="bilder/film-beyond.jpg" aria-label="Neon Ahead, Beyond"><source src="film/beyond.mp4" type="video/mp4"></video><button type="button" class="pause steht"><i></i><span class="nur-vorlesen"><span data-s="de" lang="de">Film abspielen oder anhalten</span><span data-s="en" lang="en">Play or pause the clip</span></span></button></div>
+</div>
+</section>
+
+<section class="abschnitt rahmen figuren">
+<div class="worte">
+<h2 data-s="de" lang="de">24 Figuren, jede mit drei eigenen Tricks</h2><h2 data-s="en" lang="en">24 characters, each with three tricks of its own</h2>
+<p data-s="de" lang="de">Du schaltest sie mit Coins frei, die du im Lauf einsammelst. Mit echtem Geld kaufen kann man nichts.</p><p data-s="en" lang="en">You unlock them with coins you collect on the run. Nothing can be bought with real money.</p>
+</div>
+<ul class="reihe">
+<li><img src="bilder/figur-nyx.jpg" alt="" width="296" height="370" loading="lazy">Nyx</li>
+<li><img src="bilder/figur-vector.jpg" alt="" width="296" height="370" loading="lazy">Vector</li>
+<li><img src="bilder/figur-pulse.jpg" alt="" width="296" height="370" loading="lazy">Pulse</li>
+<li><img src="bilder/figur-ember.jpg" alt="" width="296" height="370" loading="lazy">Ember</li>
+<li><img src="bilder/figur-ghost.jpg" alt="" width="296" height="370" loading="lazy">Ghost</li>
+<li><img src="bilder/figur-void.jpg" alt="" width="296" height="370" loading="lazy">Void</li>
+<li><img src="bilder/figur-cube.jpg" alt="" width="296" height="370" loading="lazy"><span data-s="de" lang="de">Kubus</span><span data-s="en" lang="en">Cube</span></li>
+<li><img src="bilder/figur-delta.jpg" alt="" width="296" height="370" loading="lazy">Delta</li>
+<li><img src="bilder/figur-hexa.jpg" alt="" width="296" height="370" loading="lazy">Hexa</li>
+<li><img src="bilder/figur-orbit.jpg" alt="" width="296" height="370" loading="lazy">Orbit</li>
+<li><img src="bilder/figur-prisma.jpg" alt="" width="296" height="370" loading="lazy">Prisma</li>
+<li><img src="bilder/figur-penta.jpg" alt="" width="296" height="370" loading="lazy">Penta</li>
+<li><img src="bilder/figur-volt.jpg" alt="" width="296" height="370" loading="lazy">Volt</li>
+<li><img src="bilder/figur-halo.jpg" alt="" width="296" height="370" loading="lazy">Halo</li>
+<li><img src="bilder/figur-swarm.jpg" alt="" width="296" height="370" loading="lazy"><span data-s="de" lang="de">Schwarm</span><span data-s="en" lang="en">Swarm</span></li>
+<li><img src="bilder/figur-helix.jpg" alt="" width="296" height="370" loading="lazy">Helix</li>
+<li><img src="bilder/figur-kestrel.jpg" alt="" width="296" height="370" loading="lazy">Kestrel</li>
+<li><img src="bilder/figur-pip.jpg" alt="" width="296" height="370" loading="lazy">Pip</li>
+<li><img src="bilder/figur-aegis.jpg" alt="" width="296" height="370" loading="lazy">Aegis</li>
+<li><img src="bilder/figur-rocket.jpg" alt="" width="296" height="370" loading="lazy"><span data-s="de" lang="de">Rakete</span><span data-s="en" lang="en">Rocket</span></li>
+<li><img src="bilder/figur-nomad.jpg" alt="" width="296" height="370" loading="lazy">Nomad</li>
+<li><img src="bilder/figur-boxer.jpg" alt="" width="296" height="370" loading="lazy">Boxer</li>
+<li><img src="bilder/figur-tundra.jpg" alt="" width="296" height="370" loading="lazy">Tundra</li>
+<li><img src="bilder/figur-sphere.jpg" alt="" width="296" height="370" loading="lazy">Sphere</li>
+</ul>
+</section>
+
+<section class="abschnitt rahmen">
+<div class="fakten">
+<h2 data-s="de" lang="de">Gut zu wissen</h2><h2 data-s="en" lang="en">Good to know</h2>
+<dl class="griffe">
+<dt><span data-s="de" lang="de">Preis</span><span data-s="en" lang="en">Price</span></dt><dd><span data-s="de" lang="de">Kostenlos. Keine Werbung, keine Käufe mit echtem Geld, kein Tracking.</span><span data-s="en" lang="en">Free. No ads, no real-money purchases, no tracking.</span></dd>
+<dt><span data-s="de" lang="de">Geräte</span><span data-s="en" lang="en">Devices</span></dt><dd><span data-s="de" lang="de">iPhone und iPad ab iOS 26 und iPadOS 26, hoch und quer</span><span data-s="en" lang="en">iPhone and iPad with iOS 26 or iPadOS 26 and later, portrait and landscape</span></dd>
+<dt><span data-s="de" lang="de">Ohne Netz</span><span data-s="en" lang="en">Offline</span></dt><dd><span data-s="de" lang="de">Komplett offline spielbar</span><span data-s="en" lang="en">Fully playable offline</span></dd>
+<dt><span data-s="de" lang="de">Ziele</span><span data-s="en" lang="en">Goals</span></dt><dd><span data-s="de" lang="de">64 Herausforderungen, Missionen und jeden Tag drei neue Tagesziele</span><span data-s="en" lang="en">64 challenges, missions and three new daily goals every day</span></dd>
+<dt>Game Center</dt><dd><span data-s="de" lang="de">3 Bestenlisten und 48 Erfolge</span><span data-s="en" lang="en">3 leaderboards and 48 achievements</span></dd>
+<dt>iCloud</dt><dd><span data-s="de" lang="de">Dein Fortschritt auf all deinen Geräten, wenn du das möchtest</span><span data-s="en" lang="en">Your progress on all your devices, if you want it</span></dd>
+<dt><span data-s="de" lang="de">Sprachen</span><span data-s="en" lang="en">Languages</span></dt><dd><span data-s="de" lang="de">Deutsch und Englisch</span><span data-s="en" lang="en">English and German</span></dd>
+</dl>
+</div>
+</section>
+</main>
+<footer class="fuss rahmen">
+<span data-s="de" lang="de">Neon Ahead ist ein Spiel von Patrick Rusak und Daniel Maiser.</span><span data-s="en" lang="en">Neon Ahead is a game by Patrick Rusak and Daniel Maiser.</span>
+<a href="mailto:neonahead.game@gmail.com">neonahead.game@gmail.com</a>
+<a href="support.html" data-s="de" lang="de">Hilfe</a><a href="support.html#en" data-s="en" lang="en">Help</a>
+<a href="privacy.html" data-s="de" lang="de">Datenschutz</a><a href="privacy.html#en" data-s="en" lang="en">Privacy</a>
+</footer>
+<script src="seite.js"></script>
+</body>
+</html>
